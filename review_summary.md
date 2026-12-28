@@ -52,3 +52,12 @@
 - 대표훈음은 최종 통합 교재(한국어문회 공식 대표훈음 기준)를 그대로 따랐고, 8급 3자(女·母·父)는 8급 교재의 어린이 눈높이 표기다.
 - 대표 낱말 빈칸의 복수 정답 판정은 작업장의 한자어 목록(약 3.8만 개) 기준이다. 전수 확인 결과 같은 독음 충돌 7건(門人/文人, 國家/國歌, 日氣/日記 등)은 모두 자동 제외되어 남아 있지 않다.
 - quiz 유형 중 '대표 낱말 빈칸'은 brief의 `훈음 맞히기 · 한자 맞히기`에 더해 참조 표준(`web_hanja_g4`)의 세 번째 유형을 그대로 계승한 것이다.
+
+## 5. 배포·라이브 검수 (2026-12-28 14:13~14:20)
+
+- GitHub 저장소 `chac99775-collab/sulsul-eomun-7-2` · `main` 커밋 `84b39fd` (문서 갱신 커밋 별도)
+- GitHub Pages: `main` / `/` (legacy) · 상태 `built` — https://chac99775-collab.github.io/sulsul-eomun-7-2/
+- 라이브 HTTP 200 (112,639 bytes)· 로컬 `index.html` SHA-256 **`48322d9a99e98d9d473529d2302cf0b05f7150a157cc5fb3a7c2a92ada65c8e6`** 일치(원격 blob `7269e5824ec4113b25883a0d4d44dd1663af9966`)
+- 라이브 Playwright 테스트 `test_web.py --url https://chac99775-collab.github.io/sulsul-eomun-7-2/` **224/224 통과** · 콘솔 오류 0 · 페이지 오류 0 (`test_result_live.txt`, `shots_live/` 30장)
+- 라이브 화면 육안 확인: `shots_live/01_home_all_390.png` 등 — 로컬과 동일(버건디·크림·골드 테마, 모드 탭, 하단 2단 링크, 자체 제작 고지)
+- QR 코드는 이 라이브 URL을 가리키며 `cv2.QRCodeDetector`로 디코딩해 일치 확인.
